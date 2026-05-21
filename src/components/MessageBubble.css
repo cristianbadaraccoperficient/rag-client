@@ -1,0 +1,32 @@
+.message-bubble {
+  margin-bottom: 1.25rem;
+}
+
+.message-question {
+  margin-bottom: 0.4rem;
+}
+
+.prompt-symbol {
+  color: var(--accent-green);
+  font-weight: bold;
+}
+
+.question-text {
+  color: var(--accent-green);
+}
+
+.message-answer {
+  padding-left: 1rem;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.message-error {
+  padding-left: 1rem;
+  color: var(--accent-red);
+}
+
+.error-prefix {
+  font-weight: bold;
+}

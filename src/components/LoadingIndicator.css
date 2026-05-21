@@ -1,0 +1,13 @@
+.loading-indicator {
+  padding: 0.5rem 0;
+  padding-left: 1rem;
+}
+
+.loading-spinner {
+  color: var(--accent-yellow);
+  margin-right: 0.5rem;
+}
+
+.loading-text {
+  color: var(--text-secondary);
+}

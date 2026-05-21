@@ -1,0 +1,46 @@
+.source-list {
+  margin-top: 0.5rem;
+  padding-left: 1rem;
+  font-size: 0.85rem;
+}
+
+.source-header {
+  color: var(--accent-cyan);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.source-item {
+  color: var(--text-secondary);
+}
+
+.source-prefix {
+  color: var(--text-secondary);
+  margin-right: 0.5rem;
+}
+
+.source-title {
+  color: var(--accent-cyan);
+  margin-right: 0.5rem;
+}
+
+.source-score {
+  margin-right: 0.5rem;
+}
+
+.score-high {
+  color: var(--accent-green);
+}
+
+.score-mid {
+  color: var(--accent-yellow);
+}
+
+.score-low {
+  color: var(--text-secondary);
+}
+
+.source-tags {
+  color: var(--text-secondary);
+  font-style: italic;
+}
